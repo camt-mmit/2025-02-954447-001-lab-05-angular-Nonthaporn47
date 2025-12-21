@@ -1,1 +1,123 @@
 /* You can add global styles to this file, and also import other style files */
+/* การตั้งค่าพื้นฐาน */
+:root {
+  --primary-blue: #007bff;
+  --secondary-blue: #e7f1ff;
+  --dark-blue: #0056b3;
+  --text-color: #333;
+  --border-color: #dee2e6;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  color: var(--text-color);
+}
+
+/* จัดกึ่งกลางหน้าเว็บตามภาพ */
+body {
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+app-root {
+  display: block;
+  max-width: 900px;
+  width: 100%;
+  text-align: left;
+}
+
+/* ปรับขนาด Logo Angular */
+.angular-logo {
+  max-width: 400px;
+  height: auto;
+  display: block;
+  margin: 0 auto 20px auto;
+}
+
+/* ส่วนหัวข้อ (H1, H2) */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--dark-blue);
+}
+
+h2 {
+  border-bottom: 2px solid var(--primary-blue);
+  padding-bottom: 10px;
+  margin-top: 30px;
+}
+
+/* เมนูนำทาง (Navigation) */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  padding: 8px 16px;
+  border: 1px solid var(--primary-blue);
+  border-radius: 4px;
+  color: var(--primary-blue);
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+nav a:hover {
+  background-color: var(--secondary-blue);
+}
+
+/* สไตล์เมื่อเมนูนั้นถูกเลือก (Active State) */
+.-st-active {
+  background-color: var(--primary-blue) !important;
+  color: white !important;
+}
+
+/* การจัดการตาราง (ใช้ในหน้า Status และ Friend) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+td,
+th {
+  padding: 12px 15px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* ทำตัวหนาที่คอลัมน์แรกเหมือนในภาพ Status */
+td:first-child {
+  font-weight: bold;
+  width: 30%;
+}
+
+/* สไตล์สำหรับหน้า Friend (หัวตาราง) */
+thead th {
+  background-color: var(--secondary-blue);
+  text-align: left;
+  color: var(--dark-blue);
+}
+
+/* ปรับแต่งลิงก์ทั่วไป */
+a {
+  color: var(--primary-blue);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* สำหรับปุ่มลิงก์ Lab ในหน้า Friend/Profile */
+.lab a {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 4px 8px;
+  background-color: #f8f9fa;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 0.9em;
+}
