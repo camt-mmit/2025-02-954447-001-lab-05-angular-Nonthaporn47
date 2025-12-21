@@ -4,13 +4,11 @@
   "cli": {
     "packageManager": "yarn",
     "analytics": "34e04c92-6187-4f12-a682-8f68135a620e",
-    "schematicCollections": [
-      "angular-eslint"
-    ]
+    "schematicCollections": ["angular-eslint"]
   },
   "newProjectRoot": "projects",
   "projects": {
-    "week-05": {
+    "lab-05": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -25,6 +23,7 @@
         "build": {
           "builder": "@angular/build:application",
           "options": {
+            "outputPath": "dist/lab-05",
             "browser": "src/main.ts",
             "tsConfig": "tsconfig.app.json",
             "inlineStyleLanguage": "scss",
@@ -34,9 +33,7 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.scss"
-            ]
+            "styles": ["src/styles.scss"]
           },
           "configurations": {
             "production": {
@@ -66,10 +63,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "week-05:build:production"
+              "buildTarget": "lab-05:build:production"
             },
             "development": {
-              "buildTarget": "week-05:build:development"
+              "buildTarget": "lab-05:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -80,10 +77,7 @@
         "lint": {
           "builder": "@angular-eslint/builder:lint",
           "options": {
-            "lintFilePatterns": [
-              "src/**/*.ts",
-              "src/**/*.html"
-            ]
+            "lintFilePatterns": ["src/**/*.ts", "src/**/*.html"]
           }
         }
       }
